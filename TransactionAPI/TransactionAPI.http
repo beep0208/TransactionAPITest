@@ -1,0 +1,29 @@
+@TransactionAPI_HostAddress = http://localhost:5090
+
+POST {{TransactionAPI_HostAddress}}/api/submittrxmessage
+Accept: application/json
+Content-Type: application/json
+
+{
+  "partnerkey": "FAKEGOOGLE",
+  "partnerrefno": "FG-00001",
+  "partnerpassword": "RkFLRVBBU1NXT1JEMTIzNA==",
+  "totalamount": 40200,
+  "items": [
+    {
+      "partneritemref": "i-00001",
+      "name": "Pen",
+      "qty": 4,
+      "unitprice": 10000
+    },
+    {
+      "partneritemref": "i-00002",
+      "name": "Ruler",
+      "qty": 2,
+      "unitprice": 100
+    }
+  ],
+  "timestamp": "2024-08-15T02:11:22.0000000Z",
+  "sig": "MDE3ZTBkODg4ZDNhYzU0ZDBlZWRmNmU2NmUyOWRhZWU4Y2M1NzQ1OTIzZGRjYTc1ZGNjOTkwYzg2MWJlMDExMw=="
+}
+
